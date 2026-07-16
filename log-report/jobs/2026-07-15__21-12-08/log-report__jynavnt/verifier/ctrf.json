@@ -1,0 +1,65 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 5,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784164364.3754041,
+            "stop": 1784164364.4044209
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_success_criterion_1_schema",
+                "status": "passed",
+                "duration": 0.0006749059999719975,
+                "start": 1784164364.396554,
+                "stop": 1784164364.3981845,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_2_total_requests",
+                "status": "passed",
+                "duration": 0.0004718049999894447,
+                "start": 1784164364.3984222,
+                "stop": 1784164364.3996105,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_3_unique_ips",
+                "status": "passed",
+                "duration": 0.0004729049999809831,
+                "start": 1784164364.3997996,
+                "stop": 1784164364.4009259,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_4_top_path",
+                "status": "passed",
+                "duration": 0.0005016060000002653,
+                "start": 1784164364.4011118,
+                "stop": 1784164364.4023182,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_5_output_file",
+                "status": "passed",
+                "duration": 0.000451903999987735,
+                "start": 1784164364.4025052,
+                "stop": 1784164364.4037025,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

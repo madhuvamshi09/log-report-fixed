@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784164688.4858494,
+            "stop": 1784164688.5267456
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_success_criterion_1_schema",
+                "status": "passed",
+                "duration": 0.0005981559999099773,
+                "start": 1784164688.5072348,
+                "stop": 1784164688.5101163,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_2_total_requests",
+                "status": "passed",
+                "duration": 0.0004680440000583985,
+                "start": 1784164688.5103478,
+                "stop": 1784164688.511609,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_3_unique_ips",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0006764639999801147,
+                "start": 1784164688.5117967,
+                "stop": 1784164688.5232892,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_success_criterion_3_unique_ips():\n        \"\"\"Success criterion 3: unique_ips equals 3.\"\"\"\n        report = load_report()\n>       assert report[\"unique_ips\"] == 3\nE       assert 999 == 3\n\n/tests/test_outputs.py:44: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_4_top_path",
+                "status": "passed",
+                "duration": 0.00045934299998862116,
+                "start": 1784164688.523526,
+                "stop": 1784164688.524743,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_success_criterion_5_output_file",
+                "status": "passed",
+                "duration": 0.0003702349999912258,
+                "start": 1784164688.5249267,
+                "stop": 1784164688.5259976,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
